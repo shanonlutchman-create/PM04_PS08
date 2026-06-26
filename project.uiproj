@@ -1,0 +1,6 @@
+{
+  "Name": "PM-04-PS08",
+  "ProjectType": "Process",
+  "Description": "Ensure documentation is updated according to required standards",
+  "MainFile": "Main.xaml"
+}
